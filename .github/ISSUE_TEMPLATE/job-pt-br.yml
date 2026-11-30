@@ -163,7 +163,7 @@ body:
     attributes:
       label: Válida até
       description: Último dia para se candidatar, no formato AAAA-MM-DD. Deixe em branco se não houver prazo.
-      placeholder: 2026-12-31
+      placeholder: "2026-12-31"
   - type: textarea
     id: apply
     attributes:

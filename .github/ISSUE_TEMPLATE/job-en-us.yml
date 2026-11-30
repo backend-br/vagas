@@ -163,7 +163,7 @@ body:
     attributes:
       label: Valid until
       description: Last day to apply, as YYYY-MM-DD. Leave blank if there is no deadline.
-      placeholder: 2026-12-31
+      placeholder: "2026-12-31"
   - type: textarea
     id: apply
     attributes:
